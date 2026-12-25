@@ -1,26 +1,11 @@
 # Semantic Forwarding for Next Generation Relay Networks
 
-This repository contains the code for simulations in the paper:
+[Enes Arda](https://enesarda.com/), Emrecan Kutay, and Aylin Yener<br>
+**CISS 2024**
 
-Enes Arda, Emrecan Kutay and Aylin Yener, Semantic Forwarding for Next Generation Relay Networks, in 2024 58th Annual Conference on Information Sciences and Systems, CISS’24, Princeton, NJ, USA, Mar. 2024.
+[Paper](https://arxiv.org/abs/2401.17247) · [IEEE Xplore](https://ieeexplore.ieee.org/document/10480169)
 
-Please cite this paper if you use or refer to this code:
-```bibtex
-@inproceedings{arda_semantic_2024,
-	title = {Semantic {Forwarding} for {Next} {Generation} {Relay} {Networks}},
-	url = {https://ieeexplore.ieee.org/document/10480169/?arnumber=10480169},
-	doi = {10.1109/CISS59072.2024.10480169},
-	abstract = {We consider cooperative semantic text communications facilitated by a relay node. We propose two types of semantic forwarding: semantic lossy forwarding (SLF) and semantic predict-and-forward (SPF). Both are machine learning aided approaches, and, in particular, utilize attention mechanisms at the relay to establish a dynamic semantic state, updated upon receiving a new source signal. In the SLF model, the semantic state is used to decode the received source signal; whereas in the SPF model, it is used to predict the next source signal, enabling proactive forwarding. Our proposed forwarding schemes do not need any channel state information and exhibit consistent performance regardless of the relay’s position. Our results demonstrate that the proposed semantic forwarding techniques outperform conventional semantic-agnostic baselines.},
-	urldate = {2024-11-02},
-	booktitle = {2024 58th {Annual} {Conference} on {Information} {Sciences} and {Systems} ({CISS})},
-	author = {Arda, Enes and Kutay, Emrecan and Yener, Aylin},
-	month = mar,
-	year = {2024},
-	note = {ISSN: 2837-178X},
-	keywords = {6G, Cooperative communication, Data mining, Machine learning, Predictive models, relay network, Relay networks, Semantic communications, semantic lossy forwarding, semantic predict-and-forward, Semantics, Simulation},
-	pages = {1--6},
-}
-```
+This repository contains the simulation code accompanying our paper.
 
 ### Training
 ```
@@ -108,4 +93,19 @@ python baseline_train_entire_network.py \
 --d-max 3e3 \
 --gamma-min 0.1 \
 --gamma-max 0.9
+```
+
+### Citation
+
+```bibtex
+@inproceedings{arda_semantic_2024,
+  title     = {Semantic Forwarding for Next Generation Relay Networks},
+  author    = {Arda, Enes and Kutay, Emrecan and Yener, Aylin},
+  booktitle = {2024 58th Annual Conference on Information Sciences and Systems (CISS)},
+  year      = {2024},
+  month     = mar,
+  pages     = {1--6},
+  doi       = {10.1109/CISS59072.2024.10480169},
+  url       = {https://ieeexplore.ieee.org/document/10480169}
+}
 ```
